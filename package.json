@@ -1,0 +1,10 @@
+{
+  "name": "@ai-native-agency/prompt-library",
+  "version": "0.1.0",
+  "description": "Versioned prompt patterns for production AI workflows, by use case and industry.",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/ai-native-agency/prompt-library.git",
+  "homepage": "https://ai-native-agency.com/glossary",
+  "keywords": ["llm-prompts", "prompt-engineering", "prompt-library", "ai-native", "claude", "gpt"],
+  "author": "AI-Native Agency <hello@ai-native-agency.com>"
+}
